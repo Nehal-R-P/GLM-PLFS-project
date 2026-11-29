@@ -99,7 +99,7 @@ GLM-PLFS-project/
 
 ## Author
 
-**Nehal R. P.**
+**Nehal R. Parate**
 
 Data Science Student
 
